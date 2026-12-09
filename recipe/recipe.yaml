@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-openlineage
-  version: "2.21.1"
+  version: "2.21.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_openlineage-${{ version }}.tar.gz
-  sha256: 03837cea2832ccec28c5b1b58a95be648e0a2434aa54f9891b4ab4b3b9bab156
+  sha256: 3fd61c95de4bd8c353ce5e403803c66f3d573925cb6a442b9c31ae7277897f3b
 
 build:
   noarch: python
